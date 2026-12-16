@@ -2,7 +2,7 @@
 
 此文件由 GitHub Actions 自动生成，请勿手动编辑素材清单部分。
 
-当前登记素材：**0** 张。
+当前登记素材：**1** 张。
 
 ## 分类统计
 
@@ -14,13 +14,13 @@
 | Logo | [Logos](Logos/) | 0 |
 | 头像 | [Avatars](Avatars/) | 0 |
 | UI 素材 | [UI](UI/) | 0 |
-| 参考图 | [RP](RP/) | 0 |
+| 参考图 | [RP](RP/) | 1 |
 
 ## 素材清单
 
 | 素材 ID | 文件 | 项目 | 尺寸 | 格式 | 大小 | 状态 |
 |---|---|---|---:|---|---:|---|
-| 暂无 | 尚未上传正式图片 | — | — | — | — | — |
+| `rp-img-5465-png` | [IMG_5465.png](https://raw.githubusercontent.com/laoyueliangdeshuishou/IHOR-Image-Library/main/RP/IMG_5465.png) | Shared | 2796×1290 | PNG | 9,033,861 B | active |
 
 ## 上传与维护
 

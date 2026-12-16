@@ -3,6 +3,23 @@
   "repository": "laoyueliangdeshuishou/IHOR-Image-Library",
   "branch": "main",
   "raw_base_url": "https://raw.githubusercontent.com/laoyueliangdeshuishou/IHOR-Image-Library/main",
-  "asset_count": 0,
-  "assets": []
+  "asset_count": 1,
+  "assets": [
+    {
+      "id": "rp-img-5465-png",
+      "filename": "IMG_5465.png",
+      "path": "RP/IMG_5465.png",
+      "category": "RP",
+      "category_label": "参考图",
+      "project": "Shared",
+      "format": "PNG",
+      "mime_type": "image/png",
+      "width": 2796,
+      "height": 1290,
+      "size_bytes": 9033861,
+      "sha256": "950d99ef97610f2a3857b064fe70fb4faa8ee18fe000d405b956c52eb8f67076",
+      "status": "active",
+      "raw_url": "https://raw.githubusercontent.com/laoyueliangdeshuishou/IHOR-Image-Library/main/RP/IMG_5465.png"
+    }
+  ]
 }
