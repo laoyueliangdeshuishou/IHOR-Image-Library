@@ -6,10 +6,12 @@ Shared public image asset library for IHOR projects.
 
 ## 素材索引
 
-- [素材总索引与维护说明](ASSET_INDEX.md)
+- [自动生成的素材总索引](ASSET_INDEX.md)
 - [机器可读素材清单](assets.json)
+- 自动索引脚本：`scripts/build_asset_index.py`
+- GitHub Actions 工作流：`.github/workflows/asset-index.yml`
 
-新增图片后，请同步登记到 `ASSET_INDEX.md` 与 `assets.json`，保持索引和实际文件一致。
+将图片上传到六个分类目录并推送到 `main` 后，工作流会自动扫描支持的图片格式，提取尺寸、格式、文件大小和 SHA-256，并更新 `ASSET_INDEX.md` 与 `assets.json`。也可在 GitHub Actions 页面手动运行 `Update image asset index`。
 
 ## 目录结构
 

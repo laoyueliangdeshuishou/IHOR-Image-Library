@@ -1,59 +1,37 @@
 # IHOR-Image-Library 素材索引
 
-本文件是素材库的人工可读总目录。当前仓库已建立分类目录，**尚未登记实际图片素材**；新增图片后按本规范补充条目。
+此文件由 GitHub Actions 自动生成，请勿手动编辑素材清单部分。
 
-## 分类入口
+当前登记素材：**0** 张。
 
-| 分类 | 目录 | 适用内容 |
-|---|---|---|
-| 应用图标 | [AppIcon](AppIcon/) | App 图标、图标源文件及导出版本 |
-| 背景图 | [Backgrounds](Backgrounds/) | 页面、卡片、播放器背景 |
-| 封面 | [Covers](Covers/) | 专辑、文章及内容封面 |
-| Logo | [Logos](Logos/) | IHOR 品牌和各项目标识 |
-| 头像 | [Avatars](Avatars/) | 用户头像、默认头像 |
-| UI 素材 | [UI](UI/) | 按钮、装饰、空状态、界面插图 |
+## 分类统计
 
-## 素材登记模板
+| 分类 | 目录 | 数量 |
+|---|---|---:|
+| 应用图标 | [AppIcon](AppIcon/) | 0 |
+| 背景图 | [Backgrounds](Backgrounds/) | 0 |
+| 封面 | [Covers](Covers/) | 0 |
+| Logo | [Logos](Logos/) | 0 |
+| 头像 | [Avatars](Avatars/) | 0 |
+| UI 素材 | [UI](UI/) | 0 |
 
-每张正式发布的图片建议记录以下信息：
+## 素材清单
 
-| 字段 | 说明 | 示例 |
-|---|---|---|
-| ID | 稳定且唯一的素材编号 | `ihor-music-player-bg-001` |
-| 文件名 | 仓库中的真实文件名 | `ihor-music-player-background-v1.webp` |
-| 分类 | 对应目录 | `Backgrounds` |
-| 项目 | 适用项目；通用素材写 `Shared` | `IHOR-MUSIC` |
-| 尺寸 | 图片像素宽 × 高 | `1920x1080` |
-| 格式 | 实际文件格式 | `WebP` |
-| 用途 | 简短描述 | 播放器主背景 |
-| Raw URL | 可直接访问的完整地址 | 见下方格式 |
-| 版本 | 素材版本 | `v1` |
-| 状态 | `active`、`deprecated` 或 `draft` | `active` |
+| 素材 ID | 文件 | 项目 | 尺寸 | 格式 | 大小 | 状态 |
+|---|---|---|---:|---|---:|---|
+| 暂无 | 尚未上传正式图片 | — | — | — | — | — |
 
-## Raw URL 生成规则
+## 上传与维护
 
-```text
-https://raw.githubusercontent.com/laoyueliangdeshuishou/IHOR-Image-Library/main/目录/文件名
-```
+1. 将图片上传到六个分类目录之一；支持 PNG、JPG/JPEG、WebP、GIF、SVG。
+2. 文件名使用英文小写、数字和连字符；同类素材请使用不同文件名。
+3. 推送到 `main` 后，GitHub Actions 会自动扫描图片并更新本文件及 `assets.json`。
+4. 图片尺寸、格式、文件大小和 SHA-256 由脚本读取。
+5. 删除图片后重新运行工作流，索引会同步移除对应条目。
+6. 请确认素材具有公开和使用授权；本仓库为 Public。
 
-例如，文件实际存放在 `Backgrounds/example.webp` 时，地址为：
+## Raw URL 规则
 
-```text
-https://raw.githubusercontent.com/laoyueliangdeshuishou/IHOR-Image-Library/main/Backgrounds/example.webp
-```
+`https://raw.githubusercontent.com/laoyueliangdeshuishou/IHOR-Image-Library/main/目录/文件名`
 
-示例仅说明拼接规则，不代表该示例图片已经存在。上传文件后再把真实 URL 登记进索引。
-
-## 更新流程
-
-1. 将图片上传到正确分类目录。
-2. 按 README 命名规范命名，确认扩展名与真实格式一致。
-3. 检查图片能否通过 Raw URL 公开访问。
-4. 在本文件新增一条素材记录。
-5. 在根目录 `assets.json` 中新增对应对象，供未来脚本或 App 工具读取。
-6. 如替换素材，优先发布新版本并更新引用；不要直接覆盖正在被 App 使用的旧文件。
-7. 删除或停止使用的素材，将状态改为 `deprecated`，不要悄悄移除仍被项目引用的文件。
-
-## 当前素材清单
-
-目前尚未上传正式图片，因此此处暂时没有素材条目。六个分类目录均已建立。
+程序化读取请使用根目录 [assets.json](assets.json)。
