@@ -29,7 +29,7 @@
 ```yaml
 - name: Fetch IHOR shared image assets
   run: |
-    curl -fsSL https://raw.githubusercontent.com/laoyueliangdeshuishou/IHOR-Image-Library/5504d1e759399dd76988d317d35bebc844fc053d/scripts/fetch_ihor_assets.py -o /tmp/fetch_ihor_assets.py
+    curl -fsSL https://raw.githubusercontent.com/laoyueliangdeshuishou/IHOR-Image-Library/abb7d5b7e02a2438b061c1aefbbddba06d49d48f/scripts/fetch_ihor_assets.py -o /tmp/fetch_ihor_assets.py
     python3 /tmp/fetch_ihor_assets.py --config ihor-assets.json --output-dir YourApp/Assets.xcassets
 ```
 
