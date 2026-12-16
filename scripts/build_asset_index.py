@@ -89,11 +89,10 @@ def inspect_image(path: Path) -> dict:
             raise ValueError(f"Cannot read image metadata: {relative}: {exc}") from exc
         mime_type = Image.MIME.get(image_format, mimetypes.guess_type(path.name)[0])
 
-    category = path.parts[-2]
-    stem = slug(path.stem)
-    category_slug = slug(category)
+    category = path.relative_to(ROOT).parts[0]
+    asset_slug = slug(path.relative_to(ROOT).as_posix().replace("/", "-"))
     return {
-        "id": f"{category_slug}-{stem}",
+        "id": asset_slug,
         "filename": path.name,
         "path": relative,
         "category": category,
