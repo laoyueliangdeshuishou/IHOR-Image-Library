@@ -3,8 +3,24 @@
   "repository": "laoyueliangdeshuishou/IHOR-Image-Library",
   "branch": "main",
   "raw_base_url": "https://raw.githubusercontent.com/laoyueliangdeshuishou/IHOR-Image-Library/main",
-  "asset_count": 1,
+  "asset_count": 2,
   "assets": [
+    {
+      "id": "appicon-quality-restoration-20261215-90749358-jpeg",
+      "filename": "quality_restoration_20261215上午90749358.jpeg",
+      "path": "AppIcon/quality_restoration_20261215上午90749358.jpeg",
+      "category": "AppIcon",
+      "category_label": "应用图标",
+      "project": "Shared",
+      "format": "JPEG",
+      "mime_type": "image/jpeg",
+      "width": 1110,
+      "height": 1110,
+      "size_bytes": 85419,
+      "sha256": "c283084a9f2912544b7d46be0bad2c92e2b1a60fe44bd3388ca015168e31d3db",
+      "status": "active",
+      "raw_url": "https://raw.githubusercontent.com/laoyueliangdeshuishou/IHOR-Image-Library/main/AppIcon/quality_restoration_20261215%E4%B8%8A%E5%8D%8890749358.jpeg"
+    },
     {
       "id": "rp-img-5465-png",
       "filename": "IMG_5465.png",

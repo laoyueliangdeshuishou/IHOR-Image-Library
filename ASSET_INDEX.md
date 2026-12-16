@@ -2,13 +2,13 @@
 
 此文件由 GitHub Actions 自动生成，请勿手动编辑素材清单部分。
 
-当前登记素材：**1** 张。
+当前登记素材：**2** 张。
 
 ## 分类统计
 
 | 分类 | 目录 | 数量 |
 |---|---|---:|
-| 应用图标 | [AppIcon](AppIcon/) | 0 |
+| 应用图标 | [AppIcon](AppIcon/) | 1 |
 | 背景图 | [Backgrounds](Backgrounds/) | 0 |
 | 封面 | [Covers](Covers/) | 0 |
 | Logo | [Logos](Logos/) | 0 |
@@ -20,6 +20,7 @@
 
 | 素材 ID | 文件 | 项目 | 尺寸 | 格式 | 大小 | 状态 |
 |---|---|---|---:|---|---:|---|
+| `appicon-quality-restoration-20261215-90749358-jpeg` | [quality_restoration_20261215上午90749358.jpeg](https://raw.githubusercontent.com/laoyueliangdeshuishou/IHOR-Image-Library/main/AppIcon/quality_restoration_20261215%E4%B8%8A%E5%8D%8890749358.jpeg) | Shared | 1110×1110 | JPEG | 85,419 B | active |
 | `rp-img-5465-png` | [IMG_5465.png](https://raw.githubusercontent.com/laoyueliangdeshuishou/IHOR-Image-Library/main/RP/IMG_5465.png) | Shared | 2796×1290 | PNG | 9,033,861 B | active |
 
 ## 上传与维护
