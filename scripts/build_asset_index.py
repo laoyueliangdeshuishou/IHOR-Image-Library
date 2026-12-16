@@ -25,6 +25,7 @@ CATEGORIES = {
     "Logos": "Logo",
     "Avatars": "头像",
     "UI": "UI 素材",
+    "RP": "参考图",
 }
 SUPPORTED = {".png", ".jpg", ".jpeg", ".webp", ".gif", ".svg"}
 IMAGE_EXTENSIONS = SUPPORTED

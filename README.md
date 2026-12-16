@@ -11,7 +11,7 @@ Shared public image asset library for IHOR projects.
 - 自动索引脚本：`scripts/build_asset_index.py`
 - GitHub Actions 工作流：`.github/workflows/asset-index.yml`
 
-将图片上传到六个分类目录并推送到 `main` 后，工作流会自动扫描支持的图片格式，提取尺寸、格式、文件大小和 SHA-256，并更新 `ASSET_INDEX.md` 与 `assets.json`。也可在 GitHub Actions 页面手动运行 `Update image asset index`。
+将图片上传到七个分类目录并推送到 `main` 后，工作流会自动扫描支持的图片格式，提取尺寸、格式、文件大小和 SHA-256，并更新 `ASSET_INDEX.md` 与 `assets.json`。也可在 GitHub Actions 页面手动运行 `Update image asset index`。
 
 ## 目录结构
 
@@ -23,6 +23,7 @@ Shared public image asset library for IHOR projects.
 | `Logos/` | IHOR 品牌及项目 Logo |
 | `Avatars/` | 头像、人物或默认头像素材 |
 | `UI/` | 按钮、装饰、空状态等界面素材 |
+| `RP/` | 参考图片、视觉风格参考、设计灵感素材 |
 
 每个目录中的 `.gitkeep` 仅用于保留空目录；有实际图片后可保留或删除。
 

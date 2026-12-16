@@ -14,6 +14,7 @@
 | Logo | [Logos](Logos/) | 0 |
 | 头像 | [Avatars](Avatars/) | 0 |
 | UI 素材 | [UI](UI/) | 0 |
+| 参考图 | [RP](RP/) | 0 |
 
 ## 素材清单
 
@@ -23,7 +24,7 @@
 
 ## 上传与维护
 
-1. 将图片上传到六个分类目录之一；支持 PNG、JPG/JPEG、WebP、GIF、SVG。
+1. 将图片上传到七个分类目录之一；支持 PNG、JPG/JPEG、WebP、GIF、SVG。
 2. 文件名使用英文小写、数字和连字符；同类素材请使用不同文件名。
 3. 推送到 `main` 后，GitHub Actions 会自动扫描图片并更新本文件及 `assets.json`。
 4. 图片尺寸、格式、文件大小和 SHA-256 由脚本读取。

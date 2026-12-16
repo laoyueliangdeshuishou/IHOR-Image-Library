@@ -11,6 +11,7 @@ on:
       - 'Logos/**'
       - 'Avatars/**'
       - 'UI/**'
+      - 'RP/**'
   workflow_dispatch:
 
 permissions:
