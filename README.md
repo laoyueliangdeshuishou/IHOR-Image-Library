@@ -4,6 +4,13 @@ Shared public image asset library for IHOR projects.
 
 仓库地址： https://github.com/laoyueliangdeshuishou/IHOR-Image-Library
 
+## 素材索引
+
+- [素材总索引与维护说明](ASSET_INDEX.md)
+- [机器可读素材清单](assets.json)
+
+新增图片后，请同步登记到 `ASSET_INDEX.md` 与 `assets.json`，保持索引和实际文件一致。
+
 ## 目录结构
 
 | 目录 | 用途 |
